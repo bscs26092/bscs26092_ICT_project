@@ -1,0 +1,81 @@
+Task1: Create GitHub repository
+What I did: Changed my name to roll number.
+Settings: Tick the README file to create repository
+Problems: No problem occurred.
+Result: Repository created.
+
+Task2: Created text files for my API keys
+What I did: All the API keys which were needed were stored.
+Setting: Never send keys to anyone or GitHub.
+Problem: No problem
+Result; Stored keys.
+
+Task3: Create groq account and get API key.
+What I did: Created a Groq account to get API key
+Settings: create API keys and changed name to ict_lab13
+Problem: No problem occurred.
+Result: Groq API key was taken.
+
+Task4:Create Pinecone account
+What I did: Created a pinecone account to get API key from there.
+Settings: open API keys from the left panel, and create API key.
+Problem: no
+Result: Pinecone API key was found
+
+Task5: Create a cloudflare account
+What I did: Went to workers AI to rest API key. From create workers API token key got the token key. Then from account ID got the account.
+            Then after getting this opened a given model which had the vector size of 1024.
+Setting: Model size must be of vector 1024.
+Problem: Cloudflare API keys had expiry of very less time. These were the most difficult keys to get and run the code.
+         Had to use 3-4 emails and other device to get the API fully working.
+Result: Got the perfect running API key.
+
+Task6: Opened the notebook in google collab to perform tasks.
+What I did: Opened notebook. Changed the name. Then place all the API keys to their specific areas in the code. Changed the name of index          and changed the chunk and overlap sizes according to the need.
+Setting: Pinecone index names may contain only lowercase letters, numbers and hyphens. No spaces, capital letters or underscores.
+Problem: No
+Result: A full perfect code was achieved with relevant API keys.
+
+Task 7: Pass the PDF and create embeddings
+What I did: Uploaded the provided PDF, extracted its text, split it into chunks and uploaded the chunks to Pinecone.
+Settings: Index name and sizes must be accurate without any error. And changes may occur for 200,500 and 1000 chunk sizes.
+Problems: 
+Result: All relevant chunks were created and stored successfully. 
+
+Task8: Writing our own system prompt for the chatbot.
+What I did: Wrote my own system prompt, using all the settings and rules that were provided.
+Settings: • Who it is and what its job is.
+• What it must do with the PDF context it receives.
+• What rules it must follow (for example, what to do when the answer is not in the
+PDF).
+• How the answer should look (length, tone, format).
+Problem: No problem
+Result: After upload answers were generated.
+
+Task9: Create index:
+What I did: I first run my section 2 to generate Chunks. Then create index in pinecone with different sizes, overlap and names. Then upload the context of PDF through pinecone.
+Settings: The indexes must be 3 of 200,500 and 1000 sizes.
+Problems: No problem.
+Result: 3 index were created in pinecone.
+
+Task10:Generate answer.
+What I did: Run cell number 4-5 to create a link for our chatbot. But before that create new cell code to run the index which we need.
+            Then on the chatbot write the question so it generates the answer. Then create a table on word or docs to check answer 
+            according to every chunk.
+Setting: Write answer of some questions. And use 3 indexes .
+Problem. No
+Result: Chatbot gave answers according the chunk size and table was created.
+
+Task11: Remove all API keys from the code. 
+What I did: Removed all the API keys from the code.
+Setting no API key.
+Problem :no
+Result: File is downloaded.
+
+Task12: Create a log file.
+What I did: Create a log file of every task step by step.
+Setting: It must contain all tasks requirements.
+Problem : no
+Result: file
+
+Task13 upload in github
