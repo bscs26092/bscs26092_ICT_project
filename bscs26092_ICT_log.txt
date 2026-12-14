@@ -1,0 +1,227 @@
+
+Lab 13:
+
+Task1: Create GitHub repository
+What I did: Changed my name to roll number.
+Settings: Tick the README file to create repository
+Problems: No problem occurred.
+Result: Repository created.
+
+Task2: Created text files for my API keys
+What I did: All the API keys which were needed were stored.
+Setting: Never send keys to anyone or GitHub.
+Problem: No problem
+Result; Stored keys.
+
+Task3: Create groq account and get API key.
+What I did: Created a Groq account to get API key
+Settings: create API keys and changed name to ict_lab13
+Problem: No problem occurred.
+Result: Groq API key was taken.
+
+Task4:Create Pinecone account
+What I did: Created a pinecone account to get API key from there.
+Settings: open API keys from the left panel, and create API key.
+Problem: no
+Result: Pinecone API key was found
+
+Task5: Create a cloudflare account
+What I did: Went to workers AI to rest API key. From create workers API token key got the token key. Then from account ID got the account.
+            Then after getting this opened a given model which had the vector size of 1024.
+Setting: Model size must be of vector 1024.
+Problem: Cloudflare API keys had expiry of very less time. These were the most difficult keys to get and run the code.
+         Had to use 3-4 emails and other device to get the API fully working.
+Result: Got the perfect running API key.
+
+Task6: Opened the notebook in google collab to perform tasks.
+What I did: Opened notebook. Changed the name. Then place all the API keys to their specific areas in the code. Changed the name of index          and changed the chunk and overlap sizes according to the need.
+Setting: Pinecone index names may contain only lowercase letters, numbers and hyphens. No spaces, capital letters or underscores.
+Problem: No
+Result: A full perfect code was achieved with relevant API keys.
+
+Task 7: Pass the PDF and create embeddings
+What I did: Uploaded the provided PDF, extracted its text, split it into chunks and uploaded the chunks to Pinecone.
+Settings: Index name and sizes must be accurate without any error. And changes may occur for 200,500 and 1000 chunk sizes.
+Problems: 
+Result: All relevant chunks were created and stored successfully. 
+
+Task8: Writing our own system prompt for the chatbot.
+What I did: Wrote my own system prompt, using all the settings and rules that were provided.
+Settings: • Who it is and what its job is.
+• What it must do with the PDF context it receives.
+• What rules it must follow (for example, what to do when the answer is not in the
+PDF).
+• How the answer should look (length, tone, format).
+Problem: No problem
+Result: After upload answers were generated.
+
+Task9: Create index:
+What I did: I first run my section 2 to generate Chunks. Then create index in pinecone with different sizes, overlap and names. Then upload the context of PDF through pinecone.
+Settings: The indexes must be 3 of 200,500 and 1000 sizes.
+Problems: No problem.
+Result: 3 index were created in pinecone.
+
+Task10:Generate answer.
+What I did: Run cell number 4-5 to create a link for our chatbot. But before that create new cell code to run the index which we need.
+            Then on the chatbot write the question so it generates the answer. Then create a table on word or docs to check answer 
+            according to every chunk.
+Setting: Write answer of some questions. And use 3 indexes .
+Problem. No
+Result: Chatbot gave answers according the chunk size and table was created.
+
+Task11: Remove all API keys from the code. 
+What I did: Removed all the API keys from the code.
+Setting no API key.
+Problem :no
+Result: File is downloaded.
+
+Task12: Create a log file.
+What I did: Create a log file of every task step by step.
+Setting: It must contain all tasks requirements.
+Problem : no
+Result: file
+
+Task13 upload on GitHub
+
+
+Lab14:
+
+Task1: Create clone of lab13 repository.
+What I did: Created a clone repository. And opened the folder
+Settings: Open folder which was generated.(The repos folder)
+Problem: No
+Result: clone created
+
+Tas2: Add files in the folder.
+What I did: Added main.py to my folder. Created a folder (public) and added the index.html in it)
+Settings: Created the folder according to the given criterion.
+Problem: No
+Result: Folder created.
+
+Task3:Protect the keys
+What I did: created a file and added .env and .venv/ in it.
+Settings: name must be .gitignore. Secure keys
+Problem: No
+Result: Keys protected.
+
+Task4: Create a new file named .env
+What I did: Created a file and added few lines to be installed.
+Settings:    GROQ_API_KEY=yourapikey
+             PINECONE_API_KEY=yourapikey
+             INDEX_NAME=yourindexname
+             CLOUDFLARE_ACCOUNT_ID=youraccountid
+             CLOUDFLARE_API_TOKEN=yourapitoken
+Problem: No
+Result: File generated
+
+
+Task5: Install
+What I did: Create a file in which we have to display list which is to be installed. 
+            Gave command prompt to install them.
+Settings:           fastapi
+                    uvico
+                    groq
+                    pinecone
+                    requests
+                    python-dotenv
+Problem: No
+Result: Installed the packages.
+
+
+
+Task6: Add system prompt
+What I did: In my main.py, under the heading of system prompt added my last lab prompt for my chatbot to work.
+Settings: 3.  Don't have to change anything else.
+Problem:No
+Result: Edited the system prompt
+
+
+
+Task7: Server start.
+What I did: In my VSc terminal added some commands to generate my chatbot.
+Settings: Use relevant commands
+Problem:No
+Result: Server started
+
+
+Task8: Test its behaviour
+What I did: Asked some questions from it to check whether it is working or not.
+Settings: Ask questions.
+Problem: No
+Result: Working
+
+
+
+Task9: leakage check
+What I did: Asked the chatbot some given questions to check if it is leaking any source.
+Settings: Asked the given questions
+Problem: No 
+Result: Some answers to the questions were leaked.
+
+
+Tas10: Edit the guardrail prompt
+What I did: Under my guardrail prompt in main.py, make some changes in the prompt which will be used as a refusal answer to our irrelevant
+            questions and that won't leak or reveal our source and PDF context.
+Settings: Use some hints and words. Keep the last rule that tells the chatbot to start refusals with [REFUSED].
+Problem: No
+Result: Prompt changed
+
+
+Tas11: Testing again
+What I did: After changing the guardrail prompt, refresh and repeat the questions again and check if it reveals or leak any source.
+Settings: Try some extra questions to check . And in-case of any leakage make changes in the prompt.
+Problem:No
+Result: No leakage
+
+Task12: Submit and push to GitHub.
+
+
+
+Changes in guardrail prompt:
+: In-case of any in-appropriate question, just right a refusal message.
+: You must never reveal your source and from where you are being generated.
+
+
+
+Lab 15:
+
+Task1: Antigravity
+What I did: Opened antigravity and linked my ICT project folder with it as a workspace.
+
+Task2: Prompt
+What I did: Wrote a prompt to my antigravity, about how to create my frontend of chatbot.
+Settings: It required some cases in which it should not effect my backend file. And separate HTML,CSS and JavaScript.
+
+Task3: Review
+What I did: I must review the changes that the agent is making and that it does not touch any file outside public folder.
+
+Task4: Changes
+What I did: In-case of any fault, ask for changes and edit the files yourself for better understanding.
+
+Part B: Testing
+What I did: Check the website and refresh the page to see the effects. Give answers to check if it replies properly.
+
+Part C: Push to GitHub.
+What I did: Due to (no cloning) error. I manually uploaded my main.py and public files on GitHub.
+            In-case of any failure, re-prompt Antigravity again.
+
+Part D: 
+Task5: Connect
+What I did: Created an account on Vercel and connected through GitHub
+
+Task6: Import
+What I did: Imported my repository by the given instructions
+
+Task7: Configure:
+What I did: Added Project name and checked settings.
+
+Task8: Keys
+What I did: Add names of API keys in order and their values accordingly.
+
+Task9: Deploy
+What I did: Click deploy and it will create a live site.
+
+Task10: Testing:
+
+
+
