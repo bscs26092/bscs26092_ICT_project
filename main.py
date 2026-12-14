@@ -140,3 +140,24 @@ def chat(request: ChatRequest):
 @app.get("/")
 def home():
     return FileResponse("public/index.html")
+
+
+@app.get("/style.css")
+def style():
+    return FileResponse("public/style.css", media_type="text/css")
+
+
+@app.get("/app.js")
+def script():
+    return FileResponse("public/app.js", media_type="application/javascript")
+
+
+@app.get("/style.css")
+def style():
+    return FileResponse("public/style.css", media_type="text/css")
+
+
+@app.get("/app.js")
+def script():
+    return FileResponse("public/app.js", media_type="application/javascript")
+
