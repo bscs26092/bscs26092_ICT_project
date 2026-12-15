@@ -22,7 +22,7 @@ CLOUDFLARE_API_TOKEN = os.getenv("CLOUDFLARE_API_TOKEN")
 # ---------------------------------------------------------------
 # 2. Create the app and connect to the services (once, at startup)
 # ---------------------------------------------------------------
-app = FastAPI(title="PDF Chatbot")
+app = FastAPI(title="Learning Route")
 
 groq_client = Groq(api_key=GROQ_API_KEY)
 pinecone_client = Pinecone(api_key=PINECONE_API_KEY)
@@ -85,11 +85,29 @@ def chat(request: ChatRequest):
     history = chat_histories.setdefault(request.session_id, [])
 
     # Step 1: turn the question into an embedding (Cloudflare BGE)
+       # Step 1: turn the question into an embedding (Cloudflare BGE)
+
+    account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+
+    prefix = "CLOUDFLARE_ACCOUNT_ID="
+    if account_id.startswith(prefix):
+        account_id = account_id[len(prefix):].strip()
+
+    if not account_id:
+        raise ValueError("Cloudflare Account ID is missing")
+
+    url = (
+        f"https://api.cloudflare.com/client/v4/accounts/"
+        f"{account_id}/ai/run/@cf/baai/bge-large-en-v1.5"
+    )
+
     response = requests.post(
-        EMBEDDING_URL,
+        url,
         headers=EMBEDDING_HEADERS,
         json={"text": [request.message]},
+        timeout=30,
     )
+
     response.raise_for_status()
     query_embedding = response.json()["result"]["data"][0]
 
