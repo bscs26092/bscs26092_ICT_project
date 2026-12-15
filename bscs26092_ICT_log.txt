@@ -185,6 +185,11 @@ Changes in guardrail prompt:
 
 Lab 15:
 
+
+Antigravity: I asked my Antigravity to create a frontend, separate my index, css and js file. Add backend for css and js.
+
+The vercel link was fine only my chatbot was giving (error:500). So I changed my main.py chat areas.
+
 Task1: Antigravity
 What I did: Opened antigravity and linked my ICT project folder with it as a workspace.
 
@@ -222,6 +227,7 @@ Task9: Deploy
 What I did: Click deploy and it will create a live site.
 
 Task10: Testing:
+What I did: Asked the question from my chatbot and it answered correctly.
 
 
 
